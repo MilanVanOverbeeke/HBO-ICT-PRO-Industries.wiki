@@ -1,0 +1,1 @@
+Maandag: op maandag hebben we een plan gemaakt voor wat we in de week willen bereiken met ons spel en hoe we dit aan het eind gaan presenteren in de vorm van een demo.
